@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Death Korps of Krieg</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Death Korps of Krieg</h1>
+        <p>„V životě válka. Ve smrti mír. V životě hanba. Ve smrti vykoupení.”</p>
+        <nav>
+            <a href="index.html">Úvod</a>
+            <a href="historie.html">Historie</a>
+            <a href="bitvy.html">Bitvy</a>
+            <a href="jednotky.html">Jednotky a hodnosti</a>
+            <a href="vystroj.html">Výstroj a zbraně</a>
+            <a href="zajimavosti.html">Zajímavosti</a>
+        </nav>
+    </header>
+    <main>
+        <p>Death Korps of Krieg je fiktivní vojenská frakce ze sci-fi světa Warhammer 40 000. Jsou to elitní pluky Imperiální gardy, které pocházejí ze zničené radioaktivní planety Krieg.</p>
+        <p>Vizuálně i takticky jsou silně inspirováni vojáky z první světové války – především německou armádou (helmy typu Stahlhelm, dlouhé kabáty a plynové masky), ale také francouzskými a britskými zákopovými jednotkami.</p>
+        <img src="krieg-1.png" alt="Death Korps of Krieg">
+    <dialog id="lightbox">
+        <img src="krieg-1.png" alt="Zvětšený obrázek">
+    </dialog>
+    <script>
+        const obrazky = document.querySelectorAll('main img');
+        const okno = document.getElementById('lightbox');
+        const velkyObrazek = okno.querySelector('img');
+        obrazky.forEach(obrazek => {
+            obrazek.onclick = () => {
+                velkyObrazek.src = obrazek.src;
+                okno.showModal();
+            };
+        });
+        okno.onclick = () => okno.close();
+    </script>
+    </main>
+    <footer>
+        <p><strong>Neoficiální fanouškovský projekt</strong> – Školní projekt do předmětu IT.</p>
+        <p>Warhammer 40,000, Death Korps of Krieg a veškeré související názvy jsou ochrannými známkami společnosti Games Workshop Ltd. Stránka slouží výhradně ke studijním a nekomerčním účelům.</p>
+        <p>Kód a struktura webu byly vytvořeny autorem za konzultační pomoci umělé inteligence.</p>
+    </footer>
+    <dialog id="lightbox">
+</body>
+</html>

@@ -1,0 +1,152 @@
+body {
+    background-color:#2b2d2c;
+    color:#c8c5b8;
+    font-family: 'Courier New', monospace;
+    margin:0;
+}
+header {
+    background-color:#111211;
+    padding: 30px 20px;
+    border-bottom: 3px solid #5c5346;
+}
+header p {
+    color:#8c8576;
+    text-align: center;
+    font-style: italic;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+footer{
+    background-color:#111211;
+    color:#8c8576;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 60px;
+    border-top: 3px solid #5c5346;
+    font-size: 13px;
+    line-height: 1.5;
+}
+footer p {
+    max-width: 800px;
+    margin: 6px auto;
+}
+h1 {
+    color:#e6e2d3;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 0;
+}
+h2 {
+    color:#e6e2d3;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #5c5346;
+    padding-bottom: 8px;
+    margin-top: 10px;
+}
+h3 {
+    color:#d4cbb8;
+    margin-top: 45px;
+    border-bottom: 1px dashed #5c5346;
+    padding-bottom: 6px;
+}
+h4 {
+    color:#a89b84;
+    margin-top: 25px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+    text-align: left;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+nav a,
+nav a:link,
+nav a:visited {
+    color:#e6e2d3;
+    background-color:#1b1c1b;
+    text-decoration: none;
+    border: 1px solid #5c5346;
+    padding: 8px 20px;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.2s;
+}
+nav a:hover,
+nav a:active {
+    background-color:#5c5346;
+    color:#111211;
+}
+main img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    border: 2px solid #5c5346;
+    cursor: zoom-in;
+}
+dialog {
+    background: transparent;
+    border: none;
+    padding: 0;
+    max-width: 90vw;
+    max-height: 90vh;
+    cursor: zoom-out;
+}
+dialog img {
+    max-width: 100%;
+    max-height: 85vh;
+    border: 2px solid #5c5346;
+    display: block;
+    cursor: zoom-out;
+}
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.85);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background-color: #1d1f1d;
+}
+th, td {
+    border: 1px solid #5c5346;
+    padding: 12px 15px;
+    text-align: left;
+}
+th {
+    background-color: #111211;
+    color: #e6e2d3;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+tr:hover {
+    background-color: #252725;
+}
+.dvojice {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+    max-width: 850px;
+}
+.dvojice img {
+    width: 48%;
+    max-width: none;
+    margin: 0;
+    object-fit: cover;
+}
